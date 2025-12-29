@@ -12,6 +12,8 @@ public class Test1 {
 	      a[0]=200;
 	      a[1]=300;
 	      a[2]=2;
+		  a[3]=455;
+		  a[4]=56;
 	      
 	      System.out.println(a[4]);
 	
